@@ -145,7 +145,7 @@ class NLPController(BaseController):
         if not vector or len(vector) == 0:
             return False
         
-        results = self.vectordb_client.search_by_vector(
+        results = self.vectordb_client.dense_search(
             collection_name=cache_collection_name,
             vector=vector,
             limit=limit,
