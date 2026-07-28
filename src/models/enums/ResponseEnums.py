@@ -28,3 +28,4 @@ class ResponseSignal(Enum):
     ASSET_INTEGRITY_ERROR = "error_while_inserting_asset"
     NO_FILES_PROVIDED = "No_files_provided"
     
+    

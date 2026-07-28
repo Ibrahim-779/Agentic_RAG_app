@@ -32,3 +32,4 @@ class Asset(SQLAlchemyBase):
         UniqueConstraint(asset_project_id, asset_name, name='uq_asset_project_id_name'),
         UniqueConstraint(asset_project_id, file_hash, name='uq_asset_project_id_hash')
     )
+    

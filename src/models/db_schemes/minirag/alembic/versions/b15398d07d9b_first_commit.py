@@ -62,7 +62,6 @@ def upgrade() -> None:
     )
     op.create_index('ix_chunk_asset_id', 'chunks', ['chunk_asset_id'], unique=False)
     op.create_index('ix_chunk_project_id', 'chunks', ['chunk_project_id'], unique=False)
-    
     # ### end Alembic commands ###
 
 

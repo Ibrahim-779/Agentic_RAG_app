@@ -1,3 +1,6 @@
-env/.env*
-!env/.env.example.*
-minirag/alembic.ini
+mongodb
+.env
+env/.env.app
+env/.env.grafana
+env/.env.postgres
+env/.env.postgres-exporter
